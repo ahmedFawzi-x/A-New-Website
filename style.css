@@ -1,0 +1,25 @@
+.card {
+  width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #333;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  text-align: center;
+  transition: all 0.3s ease; 
+}
+
+.card.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+}
